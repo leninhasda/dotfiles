@@ -179,6 +179,9 @@ automatically-unhide-macos-hidden-apps = false
     #alt-shift-z = 'move-node-to-workspace Z'
 
     alt-shift-f = 'fullscreen'
+    alt-shift-ctrl-h = 'join-with left'
+    alt-shift-ctrl-l = 'join-with right'
+
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#workspace-back-and-forth
     alt-tab = 'workspace-back-and-forth'
@@ -210,3 +213,62 @@ automatically-unhide-macos-hidden-apps = false
     down = 'volume down'
     up = 'volume up'
     # shift-down = ['volume set 0', 'mode main']
+
+# startup config
+# workspace 1: slack + vscode
+[[on-window-detected]]
+    if.app-name-regex-substring = 'Slack'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 1'
+[[on-window-detected]]
+    if.app-name-regex-substring = 'Code'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 1'
+
+# workspace 2: cursor
+[[on-window-detected]]
+    if.app-name-regex-substring = 'Cursor'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 2'
+
+# workspace 3: chrome
+[[on-window-detected]]
+    if.app-name-regex-substring = 'Google Chrome'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 3'
+
+# workspace 4: TablePlus
+[[on-window-detected]]
+    if.app-name-regex-substring = 'TablePlus'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 4'
+
+# workspace 5: Postman
+[[on-window-detected]]
+    if.app-name-regex-substring = 'Postman'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 5'
+
+# workspace 6:
+# [[on-window-detected]]
+#     if.app-name-regex-substring = 'Google Chrome'
+#     if.during-aerospace-startup = true
+#     run = 'move-node-to-workspace 1'
+
+# workspace 7: iterm
+[[on-window-detected]]
+    if.app-name-regex-substring = 'iTerm2'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 7'
+
+# workspace 8:
+# [[on-window-detected]]
+#     if.app-name-regex-substring = 'Google Chrome'
+#     if.during-aerospace-startup = true
+#     run = 'move-node-to-workspace 1'
+
+# workspace 9: brave
+[[on-window-detected]]
+    if.app-name-regex-substring = 'Brave Browser'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 9'
