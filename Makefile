@@ -29,7 +29,9 @@ git-conf:
 	ln -s $(HOME)/dotfiles/git/.gitignore $(HOME)/.gitignore
 	
 nvim-conf:
+	mkdir -p $(HOME)/.config/nvim
 	rm -f $(HOME)/.config/nvim/init.lua
 	ln -s $(HOME)/dotfiles/nvim/init.lua $(HOME)/.config/nvim/init.lua
 	rm -f $(HOME)/.config/nvim/plugins.lua
+	mkdir -p $(HOME)/.config/nvim/lua
 	ln -s $(HOME)/dotfiles/nvim/init.lua $(HOME)/.config/nvim/lua/plugins.lua
